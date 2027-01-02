@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "e0b6246e61de",
-  "cards": 439,
+  "version": "973e5fa53f47",
+  "cards": 447,
   "files": [
     {
       "path": "kartlar/algoritma.json",
@@ -11,15 +11,15 @@
     },
     {
       "path": "kartlar/astronomi.json",
-      "sha256": "b875fe92355ce186bce79a2a5913dce25f32891d87dae7d334a928c54512aae0",
-      "bytes": 48944,
-      "cards": 22
+      "sha256": "41b155f9050cf4fade40984701dda5500dfd8f4d520a0a1ae7a356d383a4dd1b",
+      "bytes": 51119,
+      "cards": 23
     },
     {
       "path": "kartlar/biyoelektrik.json",
-      "sha256": "8ea531b07447524986a50485e518be75c97e5b92dbfd81c9f3b2c7491c37ba9e",
-      "bytes": 276751,
-      "cards": 89
+      "sha256": "179fe6f6f7aca45592f5d361f7a74888f3da9fe926604566c94cc9bf110220df",
+      "bytes": 281568,
+      "cards": 91
     },
     {
       "path": "kartlar/biyoloji.json",
@@ -29,9 +29,9 @@
     },
     {
       "path": "kartlar/felsefe.json",
-      "sha256": "7a03e7cfcb2860e5a02cd03cfa37858934cefafa8b957114d50befb189888f92",
-      "bytes": 293529,
-      "cards": 94
+      "sha256": "e6e08e36e04f47afae133ed0f0b2237b46899142b35b860212c4204bd259c241",
+      "bytes": 298393,
+      "cards": 96
     },
     {
       "path": "kartlar/fizik.json",
@@ -41,9 +41,9 @@
     },
     {
       "path": "kartlar/kimya.json",
-      "sha256": "6756c64341617daa68c0118ec43f85a35d1765bbcf9988fd1ae08ad59352a4cf",
-      "bytes": 46339,
-      "cards": 21
+      "sha256": "af55d102906f2dc2adce5f81258f231bf46aee25ebb7afc7599e464d0b0b5391",
+      "bytes": 48636,
+      "cards": 22
     },
     {
       "path": "kartlar/matematik.json",
@@ -53,9 +53,9 @@
     },
     {
       "path": "kartlar/norobilim.json",
-      "sha256": "5c186aa428d3a873fca8265aa608ca352f792ff670dc26090e3dafada67484c0",
-      "bytes": 279935,
-      "cards": 87
+      "sha256": "f033724270e52da513396fa877531877182451f6c2326bc9c141ba43b36c4fa3",
+      "bytes": 284986,
+      "cards": 89
     },
     {
       "path": "kartlar/veri.json",
